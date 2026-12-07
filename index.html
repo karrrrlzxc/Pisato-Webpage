@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pisato | Pizza sa Kanto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#" class="logo" onclick="showHome()">Pisato<span>♨️
+
+        <nav>
+            <a href="#" onclick="showHome()">Home</a>
+            <a href="#" onclick="showMenu()">Menu</a>
+            <a href="#" onclick="showAbout()">About</a>
+        </nav>
+
+        <button id="openCart" class="cart-button">
+            Bag (<span id="cartCount">0</span>)
+        </button>
+    </header>
+
+    <!-- HOME PAGE -->
+    <main id="homePage">
+
+        <section class="hero">
+            <img class="hero-image" src="images/fresh.webp" alt="Freshly baked pizza">
+
+            <div class="hero-content">
+                <p class="eyebrow">AUTHENTIC FLAVOR. FRESHLY BAKED.</p>
+                <h1>A little slice<br>of <span>happiness.</span></h1>
+
+                <p class="hero-description">
+                    Fresh ingredients, handcrafted dough, and unforgettable
+                    flavors. Experience pizza made with passion.
+                </p>
+
+                <button class="main-button" onclick="showMenu()">
+                    Explore Our Menu →
+                </button>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <p class="eyebrow">OUR STORY</p>
+            <h2>Made with passion.<br>Served with love.</h2>
+
+            <p>
+                At Pisato, we believe every great pizza starts with
+                quality ingredients and a little creativity. From our
+                handcrafted crust to our delicious toppings, every bite
+                is made to bring people together.
+            </p>
+
+            <button class="outline-button" onclick="showMenu()">
+                Discover Our Pizzas →
+            </button>
+        </section>
+
+    </main>
+
+    <!-- MENU PAGE -->
+    <main id="menuPage" style="display: none;">
+
+        <section class="menu-hero">
+            <img class="menu-hero-image" src="images/hero-pizza.png" alt="Our signature pizza">
+
+            <div class="menu-hero-content">
+                <p class="eyebrow">FRESH FROM OUR OVEN</p>
+                <h1>Our <span>Menu.</span></h1>
+                <p>Handcrafted pizzas made with the finest ingredients.</p>
+            </div>
+        </section>
+
+        <section class="menu-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">MADE FRESH DAILY</p>
+                    <h2>Choose your favorite.</h2>
+                </div>
+
+                <button class="outline-button" onclick="showHome()">
+                    ← Back Home
+                </button>
+            </div>
+
+            <!-- PIZZA CARDS: IMAGES ARE IN HTML -->
+
+            <div class="pizza-grid" id="pizzaGrid">
+
+                <article class="pizza-card"
+                    data-id="margherita"
+                    data-name="Margherita"
+                    data-price="249"
+                    data-origin="Naples, Italy"
+                    data-ingredients="Tomato, mozzarella, fresh basil"
+                    data-description="A timeless classic with fresh and simple flavors.">
+
+                    <div class="pizza-photo">
+                        <img src="images/margherita pizza.jpg" alt="Margherita pizza">
+
+                        <div class="pizza-overlay">
+                            <small>ORIGIN · Naples, Italy</small>
+                            <p>Tomato, mozzarella, fresh basil</p>
+                        </div>
+                    </div>
+
+                    <div class="pizza-info">
+                        <div class="pizza-top">
+                            <h3>Margherita</h3>
+                            <span class="price">₱249</span>
+                        </div>
+
+                        <p>A timeless classic with fresh and simple flavors.</p>
+
+                        <button class="customize">Customize ↗</button>
+                    </div>
+                </article>
+
+                <article class="pizza-card"
+                    data-id="pepperoni"
+                    data-name="Pepperoni"
+                    data-price="299"
+                    data-origin="Italian-American classic"
+                    data-ingredients="Tomato, mozzarella, pepperoni"
+                    data-description="Savory pepperoni with delicious melted cheese.">
+
+                    <div class="pizza-photo">
+                        <img src="images/pepperoni.jpg" alt="Pepperoni pizza">
+
+                        <div class="pizza-overlay">
+                            <small>ORIGIN · Italian-American classic</small>
+                            <p>Tomato, mozzarella, pepperoni</p>
+                        </div>
+                    </div>
+
+                    <div class="pizza-info">
+                        <div class="pizza-top">
+                            <h3>Pepperoni</h3>
+                            <span class="price">₱299</span>
+                        </div>
+
+                        <p>Savory pepperoni with delicious melted cheese.</p>
+
+                        <button class="customize">Customize ↗</button>
+                    </div>
+                </article>
+
+                <article class="pizza-card"
+                    data-id="hawaiian"
+                    data-name="Hawaiian"
+                    data-price="279"
+                    data-origin="Canada"
+                    data-ingredients="Ham, pineapple, mozzarella"
+                    data-description="Sweet pineapple and smoky ham in every bite.">
+
+                    <div class="pizza-photo">
+                        <img src="images/hawaiian.avif" alt="Hawaiian pizza">
+
+                        <div class="pizza-overlay">
+                            <small>ORIGIN · Canada</small>
+                            <p>Ham, pineapple, mozzarella</p>
+                        </div>
+                    </div>
+
+                    <div class="pizza-info">
+                        <div class="pizza-top">
+                            <h3>Hawaiian</h3>
+                            <span class="price">₱279</span>
+                        </div>
+
+                        <p>Sweet pineapple and smoky ham in every bite.</p>
+
+                        <button class="customize">Customize ↗</button>
+                    </div>
+                </article>
+
+                <article class="pizza-card"
+                    data-id="garden"
+                    data-name="Garden Veggie"
+                    data-price="269"
+                    data-origin="Inspired by Italian vegetables"
+                    data-ingredients="Bell pepper, mushroom, olives"
+                    data-description="A fresh mix of colorful and tasty vegetables.">
+
+                    <div class="pizza-photo">
+                        <img src="images/garden veggie.jpg" alt="Garden veggie pizza">
+
+                        <div class="pizza-overlay">
+                            <small>ORIGIN · Italian-inspired</small>
+                            <p>Bell pepper, mushroom, olives</p>
+                        </div>
+                    </div>
+
+                    <div class="pizza-info">
+                        <div class="pizza-top">
+                            <h3>Garden Veggie</h3>
+                            <span class="price">₱269</span>
+                        </div>
+
+                        <p>A fresh mix of colorful and tasty vegetables.</p>
+
+                        <button class="customize">Customize ↗</button>
+                    </div>
+                </article>
+
+                <article class="pizza-card"
+                    data-id="fourcheese"
+                    data-name="Four Cheese"
+                    data-price="319"
+                    data-origin="Inspired by Italian quattro formaggi"
+                    data-ingredients="Mozzarella, cheddar, parmesan, blue cheese"
+                    data-description="A rich and creamy pizza for cheese lovers.">
+
+                    <div class="pizza-photo">
+                        <img src="images/fourcheese.jpg" alt="Four cheese pizza">
+
+                        <div class="pizza-overlay">
+                            <small>ORIGIN · Italian-inspired</small>
+                            <p>Mozzarella, cheddar, parmesan, blue cheese</p>
+                        </div>
+                    </div>
+
+                    <div class="pizza-info">
+                        <div class="pizza-top">
+                            <h3>Four Cheese</h3>
+                            <span class="price">₱319</span>
+                        </div>
+
+                        <p>A rich and creamy pizza for cheese lovers.</p>
+
+                        <button class="customize">Customize ↗</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- PIZZA CUSTOMIZATION MODAL -->
+    <div class="overlay" id="pizzaOverlay">
+        <div class="modal pizza-modal">
+
+            <button class="close-button" data-close="pizzaOverlay">×</button>
+
+            <div class="modal-image-container">
+                <img id="modalImage" src="images/margherita.jpg" alt="Selected pizza">
+            </div>
+
+            <div class="modal-content">
+                <p class="eyebrow">CUSTOMIZE YOUR PIZZA</p>
+                <h2 id="modalName"></h2>
+                <p id="modalDescription" class="modal-description"></p>
+                <p id="basePrice" class="base-price"></p>
+
+                <h3>Extra toppings</h3>
+                <div id="addonList" class="addon-list"></div>
+
+                <div class="quantity-control">
+                    <span>Quantity</span>
+
+                    <div>
+                        <button id="minus">−</button>
+                        <span id="quantity">1</span>
+                        <button id="plus">+</button>
+                    </div>
+                </div>
+
+                <div class="total-row">
+                    <span>Total</span>
+                    <strong id="modalTotal">₱0</strong>
+                </div>
+
+                <button id="addPizza" class="main-button full-button">
+                    Add to Bag
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CART MODAL -->
+    <div class="overlay" id="cartOverlay">
+        <div class="modal cart-modal">
+
+            <button class="close-button" data-close="cartOverlay">×</button>
+
+            <p class="eyebrow">YOUR ORDER</p>
+            <h2>Your Shopping Bag</h2>
+
+            <div id="cartItems" class="cart-items">
+                <p>Your bag is empty.</p>
+            </div>
+
+            <div class="cart-total">
+                <span>Total Amount</span>
+                <strong id="cartTotal">₱0</strong>
+            </div>
+
+            <h3 class="payment-heading">Payment Method</h3>
+
+            <div class="payment-options">
+                <label>
+                    <input type="radio" name="payment" value="GCash" checked>
+                    GCash
+                </label>
+
+                <label>
+                    <input type="radio" name="payment" value="Maya">
+                    Maya
+                </label>
+
+                <label>
+                    <input type="radio" name="payment" value="PayPal">
+                    PayPal
+                </label>
+
+                <label>
+                    <input type="radio" name="payment" value="Cash on Delivery">
+                    Cash on Delivery
+                </label>
+            </div>
+
+            <button id="checkout" class="main-button full-button">
+                Place Order
+            </button>
+
+            <p class="payment-note">
+                Online payment options are for demonstration only.
+                A payment gateway is needed for real transactions.
+            </p>
+
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div id="toast" class="toast"></div>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#" class="logo">Pisato<span>♨️
+        <p>Freshly baked. Always made with love.</p>
+        <small>© 2026 Pisato. All rights reserved.</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
